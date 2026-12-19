@@ -1,0 +1,19 @@
+{
+  "name": "sql_class",
+  "version": "1.0.0",
+  "description": "leraning sql with node",
+  "license": "ISC",
+  "author": "Arya Mishra",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0",
+    "uuid": "^14.0.3"
+  }
+}
